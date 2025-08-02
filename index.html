@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Book Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="intro">
+            <img src="logo.png" alt="Book Store Logo" class="logo">
+            <p>Your one-stop shop for all your book needs!</p>
+        <h1>Welcome to Aluna Stanford Dom Book Store</h1>
+        <br>
+        <nav>
+            <ul>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        <h2>Adding Books To The Book Store</h2>
+        <div class="mb-3">
+            <label for="book-author" class="form-label">Author</label>
+            <input
+              type="text"
+              class="form-control"
+              id="book-author"
+              name="book-author"
+              placeholder="Enter author's name"
+              required
+            />
+          </div>
+        <div class="mb-3">
+            <label for="book-title" class="form-label">Title</label>
+            <input
+              type="text"
+              class="form-control"
+              id="book-title"
+              name="book-title"
+              placeholder="Enter book title"
+              required
+            />
+            </div>
+        <div class="mb-3">
+            <label for="publisher" class="form-label">Publisher</label>
+            <input
+              type="text"
+              class="form-control"
+              id="publisher"
+              name="publisher"
+              placeholder="Enter Publisher's name"
+              required
+            />
+        </div>
+            </textarea>
+        <button type="submit" class="btn btn-primary">Add Book</button>
+    </header>
+    <main>
+        <section id="books">
+            <h2>Featured Books</h2>
+                <br>
+                <table>
+                    <thead>
+                      <tr>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Publisher</th>
+                        <th>Action</th>
+                      </tr>
+                    </thead>
+                    <tbody id="bookList"></tbody>
+                      <!-- Rows are populated here by JavaScript -->
+                  </table>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions, feel free to reach out!</p>
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" name="name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Aluna Stanford Dom Book Store</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

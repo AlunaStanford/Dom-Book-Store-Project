@@ -1,0 +1,151 @@
+.intro {
+    font-size: 1.2em;
+    color: #333;
+    margin: 20px 0;
+    text-align: center;
+}
+li {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    background-color: #FFFFE0;
+    transition: background-color 0.3s ease;
+}
+ul {
+    list-style-type: none;
+    text-align: justify;
+    padding-block: 0;
+    margin-inline-start: 0;
+    width: 15%;
+    background-color: #D3D3D3;
+    flex-direction:row;
+    
+}
+.mb-3 {
+    font-weight: bold;
+    margin-bottom: 5px;
+    padding: 20px 0;
+    border-radius: 5px;
+    text-align:center;
+    background-color: #CD5C5C;
+}
+/* add book button style*/
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 16px;
+    background-color: #F0E68C;
+    transition: background-color 0.3s ease; 
+}
+.btn-primary:hover {
+    background-color: #00b357;
+}
+
+/*organizing the books table*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  thead {
+    background-color: #4a90e2;
+    color: white;
+  }
+  
+  thead th {
+    padding: 12px;
+    text-align: left;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+  }
+  
+  tbody tr {
+    border-bottom: 1px solid #ddd;
+  }
+  
+  tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  tbody tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  tbody td {
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    color: #333;
+  }
+  
+  .delete-btn {
+    background-color: #e74c3c;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease-in-out;
+  }
+  
+  .delete-btn:hover {
+    background-color: #c0392b;
+  }
+  
+  @media screen and (max-width: 600px) {
+    table, thead, tbody, th, td, tr {
+      display: block;
+    }
+  
+    thead {
+      display: none;
+    }
+  
+    tbody tr {
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 10px;
+    }
+  
+    tbody td {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+    }
+  
+    tbody td::before {
+      content: attr(data-label);
+      font-weight: bold;
+      width: 100px;
+    }
+  }
+  
+/* Responsive design for the book list */
+@media (max-width: 768px) {
+    ul {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+    li {
+        width: 90%;
+        margin: 10px auto;
+    }
+    .intro {
+        font-size: 1em;
+        margin: 10px 0;
+    }
+    .mb-3 {
+        font-size: 1.2em;
+        padding: 15px 0;
+    }
+}
